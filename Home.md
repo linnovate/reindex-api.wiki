@@ -32,6 +32,10 @@ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --heade
 run mongo script to save categories as array (split by | )  -  
 node scripts/categories2array.js  (check if mongo connection url is correct)  
 run mapping to the new index (if needed) - (mapping from https://gitlab.linnovate.net/orit/402-scriptsNdata/blob/master/mapping1.sh - notice to change the index name)  
+convert location to geo:  
+[host]/api/v1/crons/convert2geo  
+(do not forget to add the token (consumers/crons.js))  
+
 
 reindex with reindex consumer (rabbitmq) the new collection to records index:  
 [host]/api/v1/crons/reindex?index=[indexname]&type=[typename]&collection=[the new mongo collection]    
