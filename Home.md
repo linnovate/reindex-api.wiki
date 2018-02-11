@@ -3,22 +3,22 @@ Welcome to the reindex-api wiki!
 ## reindex new data: 
 
 update headerline of the new csv - 
-(to be like the current columns names : 
-business_name
-business_description
-address_street_name
-address_street_number
-address_street_entrance
-address_neighborhood
-address_additional_info
-address_city
-phone
-phone_2
-email
-website
-tags (by pipes)
-categories_str (by pipes))
-convert xlsx to csv with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-command-line (ssconvert - ssconvert Book1.xlsx newfile.csv) 
+(to be like the current columns names :   
+business_name  
+business_description  
+address_street_name  
+address_street_number  
+address_street_entrance  
+address_neighborhood   
+address_additional_info  
+address_city  
+phone   
+phone_2  
+email   
+website  
+tags (by pipes)  
+categories_str (by pipes))  
+convert xlsx to csv with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
 
 remove blank headerlines
