@@ -1,4 +1,13 @@
-Welcome to the reindex-api wiki!
+Welcome to the reindex-api wiki!  
+
+fill elasticsearch categories and cities:    
+sh tools/catMapping.sh  
+sh tools/recordsMapping.sh  
+
+go to localhost:3000/auth/register  
+and set role to Admin - in mongo shell  
+
+fill categories in localhost:3000/admin/categories(from categories in dataindex.csv file)  
 
 ## reindex new data: 
 
