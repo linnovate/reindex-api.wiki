@@ -9,7 +9,9 @@ go to localhost:3000/auth/register
 and set role to Admin - in mongo shell  
 
 fill categories in localhost:3000/admin/categories(from categories in dataindex.csv file)  
-
+```
+db.users.update({},{$set:{role:'Admin'}});
+```
 ## reindex new data: 
 
 update headerline of the new csv -   
