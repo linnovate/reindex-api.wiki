@@ -1,9 +1,10 @@
 Welcome to the reindex-api wiki!  
 
-fill elasticsearch categories and cities:    
+Pouplate the elasticsearch categories and cities by running the next commands...
+```
 sh tools/catMapping.sh  
 sh tools/recordsMapping.sh  
-
+```
 go to localhost:3000/auth/register  
 and set role to Admin - in mongo shell  
 
