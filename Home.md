@@ -49,16 +49,24 @@ run mongo script to save categories as array (split by | )  -
 $ node scripts/categories2array.js  (check if mongo connection url is correct)  
 
 convert location to geo:  
+In postman:
 $ [host]/api/v1/crons/convert2geo  
 (do not forget to add the token (consumers/crons.js))  
 
 
 reindex with reindex consumer (rabbitmq) the new collection to records index:  
 $ [host]/api/v1/crons/reindex?index=[indexname]&type=[typename]&collection=[the new mongo collection]    
+example: http://localhost:3005/api/v1/crons/reindex?index=reindex-records&type=record&collection=newrecords
 (do not forget to add the token (consumers/crons.js))
+ (example :2d174224b96cdf6b48faeb6e29ef5ec787168225122893f7de783c0def166ba8)
   
 
-copy the new collection to the main mongo records collection by mongodump & mongorestore:    
-$ mongodump -d [db name] -c [collection name] --out [file path]  
-$ mongorestore -d [db name]  -c [collection name] [new bson file]  
-delete the newrecords collection (from mongo)   - $ db.newrecords.drop()
+copy the new collection to the main mongo records collection by mongodump & mongorestore: 
+in mongodb server (sudo docker exec -it reindex-mongodb bash )
+$ mongodump -d [db name] -c [collection name] --out [file path] 
+ (example: $ mongodump -d reindex-dev -c newrecords --out /tmp/yehudit  )
+$ mongorestore -d [db name]  -c [collection name] [new bson file]
+ (example: mongorestore -d reindex-dev  -c newrecords  /tmp/yehudit/reindex-dev/newrecords.bson )
+type mongo to insert  mongo query
+delete the newrecords collection (from mongo)   
+ $ db.newrecords.drop()
