@@ -61,6 +61,8 @@ example: http://localhost:3005/api/v1/crons/reindex?index=reindex-records&type=r
 (do not forget to add the token (consumers/crons.js))
  (example :2d174224b96cdf6b48faeb6e29ef5ec787168225122893f7de783c0def166ba8)
   
+Register -localhost:3000/auth/register
+Add categories -localhost:3000/admin/categories
 
 copy the new collection to the main mongo records collection by mongodump & mongorestore: 
 in mongodb server (sudo docker exec -it reindex-mongodb bash )
