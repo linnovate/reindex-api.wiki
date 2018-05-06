@@ -37,18 +37,18 @@ copy csv file from your computer to docker:
 $ docker cp FILE_NAME.csv  reindex-app-mongodb:/FILE_NAME.csv
 (example: docker cp m_or_y.csv  reindex-mongodb:/m_or_y.csv)
 $ docker exec -it  reindex-mongodb bash  
-$ mongoimport --db reindex-dev  --collection newrecords --type csv --headerline --file FILE_NAME.csv    
 
 
 remove blank headerlines  
 
 import data to new collection -
 $ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --headerline  
+(example: $ mongoimport --db reindex-dev  --collection newrecords --type csv --headerline --file  m_or_y.csv )   
 
 
 run mongo script to save categories as array (split by | )  -  
 $ node scripts/categories2array.js  (check if mongo connection url is correct)  
-
+(NEW RECORDS SUCCESSFULY SAVED...)
 convert location to geo:  
 In postman:
 $ [host]/api/v1/crons/convert2geo  
@@ -61,8 +61,6 @@ example: http://localhost:3005/api/v1/crons/reindex?index=reindex-records&type=r
 (do not forget to add the token (consumers/crons.js))
  (example :2d174224b96cdf6b48faeb6e29ef5ec787168225122893f7de783c0def166ba8)
   
-Register -localhost:3000/auth/register
-Add categories -localhost:3000/admin/categories
 
 copy the new collection to the main mongo records collection by mongodump & mongorestore: 
 in mongodb server (sudo docker exec -it reindex-mongodb bash )
