@@ -34,7 +34,8 @@ categories_str (by pipes))
 convert xlsx to csv with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
 copy csv file from your computer to docker:   
-$ docker cp FILE_NAME.csv  reindex-app-mongodb:/FILE_NAME.csv  
+$ docker cp FILE_NAME.csv  reindex-app-mongodb:/FILE_NAME.csv
+(example: docker cp m_or_y.csv  reindex-mongodb:/m_or_y.csv)
 $ docker exec -it  reindex-mongodb bash  
 $ mongoimport --db reindex-dev  --collection newrecords --type csv --headerline --file FILE_NAME.csv    
 
