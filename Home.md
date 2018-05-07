@@ -15,7 +15,7 @@ fill categories in localhost:3000/admin/categories(from categories in dataindex.
 ```
 ## reindex new data: 
 
-update headerline of the new csv -   
+update title of the new csv -   
 (to be like the current columns names :   
 business_name  
 business_description  
@@ -48,6 +48,7 @@ $ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --hea
 
 run mongo script to save categories as array (split by | )  -  
 $ node scripts/categories2array.js  (check if mongo connection url is correct)  
+To check insetert SUCCESSFULY db.newrecords.count() 
 (NEW RECORDS SUCCESSFULY SAVED...)
 convert location to geo:  
 In postman:
