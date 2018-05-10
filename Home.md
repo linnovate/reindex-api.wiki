@@ -47,7 +47,7 @@ $ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --hea
 
 
 run mongo script to save categories as array (split by | )  -  
-$ node scripts/categories2array.js  (check if mongo connection url is correct)  
+`$ node scripts/categories2array.js`  (check if mongo connection url is correct)  
 To check insetert SUCCESSFULY db.newrecords.count() 
 (NEW RECORDS SUCCESSFULY SAVED...)
 convert location to geo:  
