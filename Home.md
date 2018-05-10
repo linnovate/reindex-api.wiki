@@ -39,7 +39,7 @@ $ docker cp FILE_NAME.csv  reindex-mongodb:/FILE_NAME.csv
 $ docker exec -it  reindex-mongodb bash  
 
 
-remove blank headerlines  
+remove blank titles  
 
 import data to new collection -
 $ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --headerline  
