@@ -42,6 +42,7 @@ copy csv file from your computer to docker:
 remove empty columns.  
 
 import data to new collection -
+`$ docker exec -it reindex-mongodb bash`
 `$ mongoimport -d [new db name] -c newrecords --type csv --file [file path] --headerline  `
 (example: $ mongoimport --db reindex-dev  --collection newrecords --type csv --headerline --file  m_or_y.csv )   
 
