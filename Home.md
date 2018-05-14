@@ -19,10 +19,9 @@ go to localhost:3000/auth/register
 fill categories in localhost:3000/admin/categories(from categories in dataindex.csv file)  
 ```
 ```
-## ## reindex new data: 
+## reindex new data: 
 
-1.
- **update title of the new csv - **  
+1. **update title of the new csv**  
 (to be like the current columns names :   
 business_name  
 business_description  
@@ -40,8 +39,6 @@ tags (by pipes)
 categories_str (by pipes))  
 convert xlsx to csv with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
-2. 
-**Add categories tree**
+2. **Add categories tree**
 
-3. 
-**Upload csv file to /admin/categories:   **
+3. **Upload csv file to /admin/categories**
