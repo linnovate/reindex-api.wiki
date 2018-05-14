@@ -3,16 +3,16 @@ Welcome to the reindex-api wiki!
 Pouplate the elasticsearch categories and cities by running the next commands...
 ```
 
-`docker exec -it reindex-api bash`
+docker exec -it reindex-api bash
 
 sh tools/catMapping.sh  
 sh tools/recordsMapping.sh    
 
-`$ docker exec -it reindex-rabbit bash  `
+$ docker exec -it reindex-rabbit bash  
 
 rabbitmq-plugins enable rabbitmq_management  
 
-restart api docker: `$docker-compose restart app-api`
+restart api docker: `$docker-compose restart app-api
 ```
 go to localhost:3000/auth/register  
 
