@@ -21,7 +21,7 @@ fill categories in localhost:3000/admin/categories(from categories in dataindex.
 ```
 ## reindex new data: 
 
-1. **update title of the new csv**  
+1. **update titles of the new csv**  
 (to be like the current columns names :   
 business_name  
 business_description  
