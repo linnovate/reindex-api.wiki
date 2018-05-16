@@ -37,8 +37,10 @@ email
 website  
 tags (by pipes)  
 categories_str (by pipes))  
-convert xlsx to csv with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
-2. **Add categories tree**
+  1.2 **convert xlsx to csv** with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-
+  command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
-3. **Upload csv file to /admin/categories**
+2. **Add categories tree --  /admin/categories**
+
+3. **Upload csv file**
