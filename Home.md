@@ -15,7 +15,7 @@ $ docker exec -it reindex-rabbit bash
 
 rabbitmq-plugins enable rabbitmq_management  
 
-restart api docker: `$docker-compose restart app-api
+restart api docker: $docker-compose restart app-api
 ```
 go to localhost:3000/auth/register  
 
