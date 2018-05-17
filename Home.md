@@ -2,8 +2,11 @@ Welcome to the reindex-api wiki!
 
 Pouplate the elasticsearch categories and cities by running the next commands...
 ```
+`git clone https://github.com/linnovate/reindex-api.git`
 
-docker exec -it reindex-api bash
+`npm install`
+
+``docker exec -it reindex-api bash``
 
 sh tools/catMapping.sh  
 sh tools/recordsMapping.sh    
