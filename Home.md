@@ -41,6 +41,6 @@ categories_str (by pipes))
   1.2 **convert xlsx to csv** with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-
   command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
 
-2. **Add categories tree --  /admin/categories**
-
-3. **Upload csv file**
+2. **Register as admin ** --  /auth/register
+3. **Add categories tree --  /admin/categories**
+4. **Upload csv file**
