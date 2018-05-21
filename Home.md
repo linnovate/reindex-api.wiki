@@ -38,8 +38,8 @@ phone
 phone_2  
 email   
 website  
-tags (by pipes)  
-categories_str (by pipes))  
+tags (separated by pipes)  
+categories_str (separated by pipes))  
 
   1.2 **convert xlsx to csv** with https://stackoverflow.com/questions/10557360/convert-xlsx-to-csv-in-linux-
   command-line (ssconvert - ssconvert Book1.xlsx newfile.csv)    
